@@ -34,3 +34,8 @@ claims:
   c4: "Borrow and collateral still move together in weekly changes, not only in levels (95% CI of the correlation of log changes above 0)"
   c5: "The utilization dip of Feb to Apr 2026 shows up as a lower supply rate (supply rate tracks utilization, Spearman above 0.9 weekly)"
   c6: "BTC-family collateral is more than half of collateral value at the pinned block"
+
+reserves:
+  # Added after pre-registration, once the weekly pull showed two large steps down in reserves.
+  # A weekly fall larger than this is traced to the block and transaction that caused it.
+  min_drop_usdc: 3000000

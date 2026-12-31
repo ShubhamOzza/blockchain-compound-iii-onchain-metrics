@@ -1,0 +1,733 @@
+{
+ "reproduce": {
+  "rows_matched": 13,
+  "rows_submitted": 13,
+  "max_rel_diff": 4.3830534874902247e-16,
+  "by_metric": {
+   "total_borrow_usdc": 0.0,
+   "total_collateral_usd": 4.3830534874902247e-16,
+   "collateralization_ratio_pct": 4.328053070429222e-16,
+   "utilization": 1.2222583557201835e-16,
+   "reserves_usdc": 0.0
+  },
+  "available": true
+ },
+ "corr": {
+  "levels_monthly": {
+   "n": 13,
+   "mean_abs": {
+    "total_borrow_usdc": 0.5913577124819686,
+    "total_collateral_usd": 0.6356824900794656,
+    "collateralization_ratio_pct": 0.40229850650939875,
+    "utilization": 0.3844113450961486,
+    "reserves_usdc": 0.45391959472347476
+   },
+   "least": "utilization",
+   "top_pair": [
+    "total_borrow_usdc",
+    "total_collateral_usd"
+   ],
+   "top_pair_r": 0.9654196103153462,
+   "r_bc": 0.9654196103153462,
+   "r_bc_lo": 0.8854147732260208,
+   "r_bc_hi": 0.989864365342853,
+   "matrix": {
+    "total_borrow_usdc": {
+     "total_borrow_usdc": 1.0,
+     "total_collateral_usd": 0.9654,
+     "collateralization_ratio_pct": -0.4587,
+     "utilization": 0.5573,
+     "reserves_usdc": 0.384
+    },
+    "total_collateral_usd": {
+     "total_borrow_usdc": 0.9654,
+     "total_collateral_usd": 1.0,
+     "collateralization_ratio_pct": -0.6676,
+     "utilization": 0.4469,
+     "reserves_usdc": 0.4628
+    },
+    "collateralization_ratio_pct": {
+     "total_borrow_usdc": -0.4587,
+     "total_collateral_usd": -0.6676,
+     "collateralization_ratio_pct": 1.0,
+     "utilization": 0.0237,
+     "reserves_usdc": -0.4592
+    },
+    "utilization": {
+     "total_borrow_usdc": 0.5573,
+     "total_collateral_usd": 0.4469,
+     "collateralization_ratio_pct": 0.0237,
+     "utilization": 1.0,
+     "reserves_usdc": -0.5098
+    },
+    "reserves_usdc": {
+     "total_borrow_usdc": 0.384,
+     "total_collateral_usd": 0.4628,
+     "collateralization_ratio_pct": -0.4592,
+     "utilization": -0.5098,
+     "reserves_usdc": 1.0
+    }
+   }
+  },
+  "levels_weekly": {
+   "n": 54,
+   "mean_abs": {
+    "total_borrow_usdc": 0.5784661703531875,
+    "total_collateral_usd": 0.6267025170283882,
+    "collateralization_ratio_pct": 0.3656222612110011,
+    "utilization": 0.4066185015943794,
+    "reserves_usdc": 0.3827032282472975
+   },
+   "least": "collateralization_ratio_pct",
+   "top_pair": [
+    "total_borrow_usdc",
+    "total_collateral_usd"
+   ],
+   "top_pair_r": 0.9491890192885477,
+   "r_bc": 0.9491890192885477,
+   "r_bc_lo": 0.9136332754933556,
+   "r_bc_hi": 0.9703339753195565,
+   "matrix": {
+    "total_borrow_usdc": {
+     "total_borrow_usdc": 1.0,
+     "total_collateral_usd": 0.9492,
+     "collateralization_ratio_pct": -0.4167,
+     "utilization": 0.6196,
+     "reserves_usdc": 0.3285
+    },
+    "total_collateral_usd": {
+     "total_borrow_usdc": 0.9492,
+     "total_collateral_usd": 1.0,
+     "collateralization_ratio_pct": -0.6747,
+     "utilization": 0.5071,
+     "reserves_usdc": 0.3758
+    },
+    "collateralization_ratio_pct": {
+     "total_borrow_usdc": -0.4167,
+     "total_collateral_usd": -0.6747,
+     "collateralization_ratio_pct": 1.0,
+     "utilization": -0.0222,
+     "reserves_usdc": -0.3489
+    },
+    "utilization": {
+     "total_borrow_usdc": 0.6196,
+     "total_collateral_usd": 0.5071,
+     "collateralization_ratio_pct": -0.0222,
+     "utilization": 1.0,
+     "reserves_usdc": -0.4776
+    },
+    "reserves_usdc": {
+     "total_borrow_usdc": 0.3285,
+     "total_collateral_usd": 0.3758,
+     "collateralization_ratio_pct": -0.3489,
+     "utilization": -0.4776,
+     "reserves_usdc": 1.0
+    }
+   }
+  },
+  "changes_weekly": {
+   "n": 53,
+   "mean_abs": {
+    "total_borrow_usdc": 0.48545324435309994,
+    "total_collateral_usd": 0.5424445052349387,
+    "collateralization_ratio_pct": 0.3331502513288411,
+    "utilization": 0.40626918553079006,
+    "reserves_usdc": 0.21005339046868118
+   },
+   "least": "reserves_usdc",
+   "top_pair": [
+    "total_collateral_usd",
+    "collateralization_ratio_pct"
+   ],
+   "top_pair_r": -0.8630562729798995,
+   "r_bc": 0.7663385644729469,
+   "r_bc_lo": 0.6256370705085154,
+   "r_bc_hi": 0.8587531855281386,
+   "matrix": {
+    "total_borrow_usdc": {
+     "total_borrow_usdc": 1.0,
+     "total_collateral_usd": 0.7663,
+     "collateralization_ratio_pct": -0.3369,
+     "utilization": 0.636,
+     "reserves_usdc": -0.2025
+    },
+    "total_collateral_usd": {
+     "total_borrow_usdc": 0.7663,
+     "total_collateral_usd": 1.0,
+     "collateralization_ratio_pct": -0.8631,
+     "utilization": 0.4106,
+     "reserves_usdc": -0.1298
+    },
+    "collateralization_ratio_pct": {
+     "total_borrow_usdc": -0.3369,
+     "total_collateral_usd": -0.8631,
+     "collateralization_ratio_pct": 1.0,
+     "utilization": -0.1016,
+     "reserves_usdc": 0.031
+    },
+    "utilization": {
+     "total_borrow_usdc": 0.636,
+     "total_collateral_usd": 0.4106,
+     "collateralization_ratio_pct": -0.1016,
+     "utilization": 1.0,
+     "reserves_usdc": -0.4768
+    },
+    "reserves_usdc": {
+     "total_borrow_usdc": -0.2025,
+     "total_collateral_usd": -0.1298,
+     "collateralization_ratio_pct": 0.031,
+     "utilization": -0.4768,
+     "reserves_usdc": 1.0
+    }
+   }
+  },
+  "changes_monthly": {
+   "n": 12,
+   "mean_abs": {
+    "total_borrow_usdc": 0.6015387612724923,
+    "total_collateral_usd": 0.5895576374673166,
+    "collateralization_ratio_pct": 0.4797097090226401,
+    "utilization": 0.5504856698655157,
+    "reserves_usdc": 0.26940771130616775
+   },
+   "least": "reserves_usdc",
+   "top_pair": [
+    "total_borrow_usdc",
+    "total_collateral_usd"
+   ],
+   "top_pair_r": 0.9192150407857598,
+   "r_bc": 0.9192150407857598,
+   "r_bc_lo": 0.7308823850502716,
+   "r_bc_hi": 0.9774654915327362,
+   "matrix": {
+    "total_borrow_usdc": {
+     "total_borrow_usdc": 1.0,
+     "total_collateral_usd": 0.9192,
+     "collateralization_ratio_pct": -0.6239,
+     "utilization": 0.6947,
+     "reserves_usdc": -0.1683
+    },
+    "total_collateral_usd": {
+     "total_borrow_usdc": 0.9192,
+     "total_collateral_usd": 1.0,
+     "collateralization_ratio_pct": -0.8812,
+     "utilization": 0.5423,
+     "reserves_usdc": -0.0155
+    },
+    "collateralization_ratio_pct": {
+     "total_borrow_usdc": -0.6239,
+     "total_collateral_usd": -0.8812,
+     "collateralization_ratio_pct": 1.0,
+     "utilization": -0.2424,
+     "reserves_usdc": -0.1714
+    },
+    "utilization": {
+     "total_borrow_usdc": 0.6947,
+     "total_collateral_usd": 0.5423,
+     "collateralization_ratio_pct": -0.2424,
+     "utilization": 1.0,
+     "reserves_usdc": -0.7225
+    },
+    "reserves_usdc": {
+     "total_borrow_usdc": -0.1683,
+     "total_collateral_usd": -0.0155,
+     "collateralization_ratio_pct": -0.1714,
+     "utilization": -0.7225,
+     "reserves_usdc": 1.0
+    }
+   }
+  }
+ },
+ "rates": {
+  "param_sets": 1,
+  "max_abs_diff_supply": 5.719493628708605e-11,
+  "max_abs_diff_borrow": 5.990874463179807e-11,
+  "spearman_supply_util": 0.9999999999999999,
+  "kink_pct": 90.0,
+  "weeks_above_kink": 17,
+  "supply_at_kink_pct": 3.2399999988206405,
+  "slope_low_pp_per_pp": 0.035999999986896,
+  "slope_high_pp_per_pp": 3.19599999999648,
+  "supply_max_pct": 9.0808572300768,
+  "supply_max_date": "2026-08-26",
+  "supply_dip_mean_pct": 2.4444929841552,
+  "supply_rest_mean_pct": 3.9309793915267197,
+  "util_dip_min_pct": 62.38791888714588,
+  "util_dip_max_pct": 70.33201758958747
+ },
+ "collateral": {
+  "pinned_total_usd": 736583254.007129,
+  "pinned_share": {
+   "BTC": 0.5751505971055088,
+   "ETH": 0.4112747155382077,
+   "Other": 0.013574687356283636
+  },
+  "pinned_wbtc_usd": 393014356.3333625,
+  "pinned_supply_usdc": 382740219.010043,
+  "trough_date": "2026-06-10",
+  "change_total": -351965823.99935174,
+  "change_qty": 19757875.530577183,
+  "qty_share_of_change": -0.05613577848573609,
+  "change_to_trough": -631016636.2755277,
+  "qty_to_trough": -149033184.05655265,
+  "qty_share_to_trough": 0.2361794848012195,
+  "btc_px_change": -0.27797353168838823,
+  "eth_px_change": -0.41050566816008505,
+  "btc_px_trough": -0.45662667595661643,
+  "eth_px_trough": -0.6039336346276984,
+  "btc_share_min": 0.5587437054540422,
+  "btc_share_max": 0.6841483226196715
+ },
+ "reserve_drops": [
+  {
+   "week": "2025-11-12",
+   "block": 23741755,
+   "drop": 4903695.28403,
+   "kind": "absorb",
+   "debt_paid": 4905286.28075,
+   "collateral_usd": 439370.01136447,
+   "collateral_assets": [
+    "deUSD",
+    "sdeUSD"
+   ],
+   "withdrawn": 0,
+   "tx": "0x0929c491fe0407c62f8c6432249fd1bbf92659516e491fd1fca404d6a2eab0f5",
+   "to": "",
+   "via": "",
+   "governor": "0x6d903f6003cca6255D85CcA4D3B5E5146dC33925"
+  },
+  {
+   "week": "2026-05-13",
+   "block": 25062401,
+   "drop": 5983603.667152001,
+   "kind": "withdraw",
+   "debt_paid": 0,
+   "collateral_usd": 0,
+   "collateral_assets": [],
+   "withdrawn": 5983604.0,
+   "tx": "0xbb64a31bc52f54722d44424df4df5dc5d0823805041ad8278a3d238247812ac0",
+   "to": "0xDcB34b56842F853A69E86De5A0c22c49d97C130C",
+   "via": "0x309a862bbC1A00e45506cB8A802D1ff10004c8C0",
+   "governor": "0x6d903f6003cca6255D85CcA4D3B5E5146dC33925"
+  }
+ ],
+ "submitted": {
+  "n": 26,
+  "ok": 25,
+  "bad": [
+   "BTC-family share of collateral at the pinned block, %"
+  ]
+ },
+ "claims": {
+  "c1": {
+   "holds": true,
+   "evidence": "13 rows, max relative difference 4.4e-16"
+  },
+  "c2": {
+   "holds": false,
+   "evidence": "least correlated: monthly Utilization (0.38), weekly Collat. ratio (0.37)"
+  },
+  "c3": {
+   "holds": true,
+   "evidence": "monthly Borrow-Collateral (0.97), weekly Borrow-Collateral (0.95)"
+  },
+  "c4": {
+   "holds": true,
+   "evidence": "weekly log changes r = 0.77, interval 0.63 to 0.86"
+  },
+  "c5": {
+   "holds": true,
+   "evidence": "Spearman 1.000; supply rate in the dip 2.44% vs 3.93% otherwise"
+  },
+  "c6": {
+   "holds": true,
+   "evidence": "BTC family 57.5% of $736.6M"
+  }
+ },
+ "prose": {
+  "n_hold": 5,
+  "n_claims": 6,
+  "ratio_identity_max_err": 4.440892098500626e-15,
+  "r_ratio_coll_changes": -0.8630562729798995,
+  "r_ratio_borrow_changes": -0.3368934153713052,
+  "r_util_borrow_changes": 0.6360450076049233,
+  "least_changes": "Reserves",
+  "least_changes_val": 0.21005339046868118,
+  "top_changes": "Collateral and Collat. ratio",
+  "top_changes_r": -0.8630562729798995,
+  "btc_pct": 57.51505971055087,
+  "eth_pct": 41.12747155382077,
+  "absorb_debt_m": 4.9052862807499995,
+  "absorb_coll_m": 0.43937001136447,
+  "absorb_gap_m": 4.46591626938553,
+  "withdraw_m": 5.983604,
+  "n_submitted": 26,
+  "n_submitted_ok": 25,
+  "fall_m": 351.96582399935176,
+  "qty_m": 19.757875530577184,
+  "btc_list": "WBTC, cbBTC, tBTC",
+  "min_drop_m": 3.0,
+  "assets_min": 12,
+  "assets_max": 13,
+  "ratio_max_weekly": 60.48851685777055,
+  "ratio_max_date": "2026-07-01",
+  "util_min_date": "2026-03-18",
+  "coll_m": 736.583254007129,
+  "coll_per_borrow": 2.118705128755469,
+  "c2_gap": 0.04099624038337829
+ },
+ "deusd": {
+  "value_first_m": 13.078971625894502,
+  "price_first": 0.99939281,
+  "first_floor_date": "2025-11-19",
+  "last_par_date": "2025-11-05"
+ },
+ "figures": {
+  "metrics": "figures/fig1_metrics.png",
+  "corr": "figures/fig2_correlations.png",
+  "rates": "figures/fig3_rates.png",
+  "mix": "figures/fig4_collateral_mix.png",
+  "split": "figures/fig5_price_vs_quantity.png",
+  "reserves": "figures/fig6_reserves.png"
+ },
+ "tables": {
+  "mean_abs": {
+   "columns": [
+    "Metric",
+    "Levels, monthly",
+    "Levels, weekly",
+    "Weekly changes"
+   ],
+   "rows": [
+    {
+     "Metric": "Borrow",
+     "Levels, monthly": 0.59,
+     "Levels, weekly": 0.58,
+     "Weekly changes": 0.49
+    },
+    {
+     "Metric": "Collateral",
+     "Levels, monthly": 0.64,
+     "Levels, weekly": 0.63,
+     "Weekly changes": 0.54
+    },
+    {
+     "Metric": "Collat. ratio",
+     "Levels, monthly": 0.4,
+     "Levels, weekly": 0.37,
+     "Weekly changes": 0.33
+    },
+    {
+     "Metric": "Utilization",
+     "Levels, monthly": 0.38,
+     "Levels, weekly": 0.41,
+     "Weekly changes": 0.41
+    },
+    {
+     "Metric": "Reserves",
+     "Levels, monthly": 0.45,
+     "Levels, weekly": 0.38,
+     "Weekly changes": 0.21
+    }
+   ]
+  },
+  "borrow_collateral": {
+   "columns": [
+    "Sample",
+    "n",
+    "r",
+    "95% interval"
+   ],
+   "rows": [
+    {
+     "Sample": "levels, monthly",
+     "n": 13,
+     "r": 0.965,
+     "95% interval": "0.885 to 0.990"
+    },
+    {
+     "Sample": "levels, weekly",
+     "n": 54,
+     "r": 0.949,
+     "95% interval": "0.914 to 0.970"
+    },
+    {
+     "Sample": "log changes, monthly",
+     "n": 12,
+     "r": 0.919,
+     "95% interval": "0.731 to 0.977"
+    },
+    {
+     "Sample": "log changes, weekly",
+     "n": 53,
+     "r": 0.766,
+     "95% interval": "0.626 to 0.859"
+    }
+   ]
+  },
+  "reserve_drops": {
+   "columns": [
+    "Week",
+    "Block",
+    "Drop, $M",
+    "What the block shows",
+    "Transaction"
+   ],
+   "rows": [
+    {
+     "Week": "2025-11-12",
+     "Block": 23741755,
+     "Drop, $M": 4.9,
+     "What the block shows": "absorb of one borrower: $4.91M of debt paid from reserves against $0.44M of deUSD and sdeUSD collateral",
+     "Transaction": "0x0929c491fe..."
+    },
+    {
+     "Week": "2026-05-13",
+     "Block": 25062401,
+     "Drop, $M": 5.98,
+     "What the block shows": "WithdrawReserves of $5.98M to 0xDcB34b56..., which only the market's governor (0x6d903f60...) can call",
+     "Transaction": "0xbb64a31bc5..."
+    }
+   ]
+  },
+  "submitted": {
+   "columns": [
+    "What",
+    "Where",
+    "Submitted",
+    "Rebuild",
+    "Verdict"
+   ],
+   "rows": [
+    {
+     "What": "correlation of total borrow and total collateral, 13 dates",
+     "Where": "Answers, b",
+     "Submitted": "0.97",
+     "Rebuild": "0.9654",
+     "Verdict": "matches"
+    },
+    {
+     "What": "mean |correlation| of utilization with the other four",
+     "Where": "section 9 output",
+     "Submitted": "0.38",
+     "Rebuild": "0.3844",
+     "Verdict": "matches"
+    },
+    {
+     "What": "mean |correlation| of total borrow",
+     "Where": "section 9 output",
+     "Submitted": "0.59",
+     "Rebuild": "0.5914",
+     "Verdict": "matches"
+    },
+    {
+     "What": "mean |correlation| of total collateral",
+     "Where": "section 9 output",
+     "Submitted": "0.64",
+     "Rebuild": "0.6357",
+     "Verdict": "matches"
+    },
+    {
+     "What": "mean |correlation| of the collateralization ratio",
+     "Where": "section 9 output",
+     "Submitted": "0.40",
+     "Rebuild": "0.4023",
+     "Verdict": "matches"
+    },
+    {
+     "What": "mean |correlation| of reserves",
+     "Where": "section 9 output",
+     "Submitted": "0.45",
+     "Rebuild": "0.4539",
+     "Verdict": "matches"
+    },
+    {
+     "What": "correlation of utilization and the collateralization ratio",
+     "Where": "Answers, a",
+     "Submitted": "0.02",
+     "Rebuild": "0.0237",
+     "Verdict": "matches"
+    },
+    {
+     "What": "correlation of utilization and total borrow",
+     "Where": "Answers, a",
+     "Submitted": "0.56",
+     "Rebuild": "0.5573",
+     "Verdict": "matches"
+    },
+    {
+     "What": "correlation of utilization and total collateral",
+     "Where": "Answers, a",
+     "Submitted": "0.45",
+     "Rebuild": "0.4469",
+     "Verdict": "matches"
+    },
+    {
+     "What": "correlation of utilization and reserves",
+     "Where": "Answers, a",
+     "Submitted": "-0.51",
+     "Rebuild": "-0.5098",
+     "Verdict": "matches"
+    },
+    {
+     "What": "correlation of the collateralization ratio and total collateral",
+     "Where": "Answers, b",
+     "Submitted": "-0.67",
+     "Rebuild": "-0.6676",
+     "Verdict": "matches"
+    },
+    {
+     "What": "lowest collateralization ratio, %",
+     "Where": "Wrapping up",
+     "Submitted": "44",
+     "Rebuild": "44.3706",
+     "Verdict": "matches"
+    },
+    {
+     "What": "highest collateralization ratio, %",
+     "Where": "Wrapping up",
+     "Submitted": "56",
+     "Rebuild": "56.2757",
+     "Verdict": "matches"
+    },
+    {
+     "What": "lowest utilization in the Feb to Apr 2026 dip, %",
+     "Where": "Answers, a",
+     "Submitted": "65",
+     "Rebuild": "64.8091",
+     "Verdict": "matches"
+    },
+    {
+     "What": "highest utilization in the dip, %",
+     "Where": "Answers, a",
+     "Submitted": "71",
+     "Rebuild": "70.675",
+     "Verdict": "matches"
+    },
+    {
+     "What": "lowest utilization outside the dip, %",
+     "Where": "Answers, a",
+     "Submitted": "87",
+     "Rebuild": "86.8174",
+     "Verdict": "matches"
+    },
+    {
+     "What": "highest utilization outside the dip, %",
+     "Where": "Answers, a",
+     "Submitted": "91",
+     "Rebuild": "90.8337",
+     "Verdict": "matches"
+    },
+    {
+     "What": "BTC-family share of collateral at the pinned block, %",
+     "Where": "section 5 reading",
+     "Submitted": "57",
+     "Rebuild": "57.5151",
+     "Verdict": "differs"
+    },
+    {
+     "What": "ETH-family share of collateral at the pinned block, %",
+     "Where": "section 5 reading",
+     "Submitted": "41",
+     "Rebuild": "41.1275",
+     "Verdict": "matches"
+    },
+    {
+     "What": "WBTC collateral at the pinned block, $M",
+     "Where": "section 5 reading",
+     "Submitted": "393",
+     "Rebuild": "393.0144",
+     "Verdict": "matches"
+    },
+    {
+     "What": "total collateral at the pinned block, $M",
+     "Where": "section 5 reading",
+     "Submitted": "737",
+     "Rebuild": "736.5833",
+     "Verdict": "matches"
+    },
+    {
+     "What": "total supply at the pinned block, $M",
+     "Where": "section 5 output",
+     "Submitted": "382.74",
+     "Rebuild": "382.7402",
+     "Verdict": "matches"
+    },
+    {
+     "What": "total borrow, Oct 2025, $M",
+     "Where": "section 7 reading",
+     "Submitted": "483",
+     "Rebuild": "482.9957",
+     "Verdict": "matches"
+    },
+    {
+     "What": "lowest total borrow (Apr 2026), $M",
+     "Where": "section 7 reading",
+     "Submitted": "258",
+     "Rebuild": "257.6111",
+     "Verdict": "matches"
+    },
+    {
+     "What": "total borrow, Oct 2026, $M",
+     "Where": "section 7 reading",
+     "Submitted": "348",
+     "Rebuild": "347.6573",
+     "Verdict": "matches"
+    },
+    {
+     "What": "total collateral, Oct 2025, $B",
+     "Where": "section 7 reading",
+     "Submitted": "1.09",
+     "Rebuild": "1.0885",
+     "Verdict": "matches"
+    }
+   ]
+  },
+  "claims": {
+   "columns": [
+    "Claim",
+    "What I registered",
+    "Result",
+    "Holds?"
+   ],
+   "rows": [
+    {
+     "Claim": "c1",
+     "What I registered": "The rebuild reads exactly the submitted 13-row dataset (relative difference below reproduce_rel_tol)",
+     "Result": "13 rows, max relative difference 4.4e-16",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "c2",
+     "What I registered": "Utilization has the lowest mean absolute correlation with the other four metrics, monthly and weekly",
+     "Result": "least correlated: monthly Utilization (0.38), weekly Collat. ratio (0.37)",
+     "Holds?": "no"
+    },
+    {
+     "Claim": "c3",
+     "What I registered": "Total borrow and total collateral are the most correlated pair, monthly and weekly",
+     "Result": "monthly Borrow-Collateral (0.97), weekly Borrow-Collateral (0.95)",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "c4",
+     "What I registered": "Borrow and collateral still move together in weekly changes, not only in levels (95% CI of the correlation of log changes above 0)",
+     "Result": "weekly log changes r = 0.77, interval 0.63 to 0.86",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "c5",
+     "What I registered": "The utilization dip of Feb to Apr 2026 shows up as a lower supply rate (supply rate tracks utilization, Spearman above 0.9 weekly)",
+     "Result": "Spearman 1.000; supply rate in the dip 2.44% vs 3.93% otherwise",
+     "Holds?": "yes"
+    },
+    {
+     "Claim": "c6",
+     "What I registered": "BTC-family collateral is more than half of collateral value at the pinned block",
+     "Result": "BTC family 57.5% of $736.6M",
+     "Holds?": "yes"
+    }
+   ]
+  }
+ }
+}

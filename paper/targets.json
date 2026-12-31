@@ -1,0 +1,162 @@
+{
+ "about": "Numbers from my submitted Assignment 3 notebook (kept locally), with the cell they appear in, and the outside sources used in the write-up.",
+ "submitted": {
+  "r_borrow_collateral": {
+   "deck": "0.97",
+   "where": "Answers, b",
+   "what": "correlation of total borrow and total collateral, 13 dates"
+  },
+  "mean_abs_utilization": {
+   "deck": "0.38",
+   "where": "section 9 output",
+   "what": "mean |correlation| of utilization with the other four"
+  },
+  "mean_abs_total_borrow_usdc": {
+   "deck": "0.59",
+   "where": "section 9 output",
+   "what": "mean |correlation| of total borrow"
+  },
+  "mean_abs_total_collateral_usd": {
+   "deck": "0.64",
+   "where": "section 9 output",
+   "what": "mean |correlation| of total collateral"
+  },
+  "mean_abs_collateralization_ratio_pct": {
+   "deck": "0.40",
+   "where": "section 9 output",
+   "what": "mean |correlation| of the collateralization ratio"
+  },
+  "mean_abs_reserves_usdc": {
+   "deck": "0.45",
+   "where": "section 9 output",
+   "what": "mean |correlation| of reserves"
+  },
+  "r_utilization_ratio": {
+   "deck": "0.02",
+   "where": "Answers, a",
+   "what": "correlation of utilization and the collateralization ratio"
+  },
+  "r_utilization_borrow": {
+   "deck": "0.56",
+   "where": "Answers, a",
+   "what": "correlation of utilization and total borrow"
+  },
+  "r_utilization_collateral": {
+   "deck": "0.45",
+   "where": "Answers, a",
+   "what": "correlation of utilization and total collateral"
+  },
+  "r_utilization_reserves": {
+   "deck": "-0.51",
+   "where": "Answers, a",
+   "what": "correlation of utilization and reserves"
+  },
+  "r_ratio_collateral": {
+   "deck": "-0.67",
+   "where": "Answers, b",
+   "what": "correlation of the collateralization ratio and total collateral"
+  },
+  "ratio_min": {
+   "deck": "44",
+   "where": "Wrapping up",
+   "what": "lowest collateralization ratio, %"
+  },
+  "ratio_max": {
+   "deck": "56",
+   "where": "Wrapping up",
+   "what": "highest collateralization ratio, %"
+  },
+  "util_dip_min": {
+   "deck": "65",
+   "where": "Answers, a",
+   "what": "lowest utilization in the Feb to Apr 2026 dip, %"
+  },
+  "util_dip_max": {
+   "deck": "71",
+   "where": "Answers, a",
+   "what": "highest utilization in the dip, %"
+  },
+  "util_rest_min": {
+   "deck": "87",
+   "where": "Answers, a",
+   "what": "lowest utilization outside the dip, %"
+  },
+  "util_rest_max": {
+   "deck": "91",
+   "where": "Answers, a",
+   "what": "highest utilization outside the dip, %"
+  },
+  "btc_share": {
+   "deck": "57",
+   "where": "section 5 reading",
+   "what": "BTC-family share of collateral at the pinned block, %"
+  },
+  "eth_share": {
+   "deck": "41",
+   "where": "section 5 reading",
+   "what": "ETH-family share of collateral at the pinned block, %"
+  },
+  "wbtc_usd_m": {
+   "deck": "393",
+   "where": "section 5 reading",
+   "what": "WBTC collateral at the pinned block, $M"
+  },
+  "collateral_usd_m": {
+   "deck": "737",
+   "where": "section 5 reading",
+   "what": "total collateral at the pinned block, $M"
+  },
+  "supply_usdc_m": {
+   "deck": "382.74",
+   "where": "section 5 output",
+   "what": "total supply at the pinned block, $M"
+  },
+  "borrow_start_m": {
+   "deck": "483",
+   "where": "section 7 reading",
+   "what": "total borrow, Oct 2025, $M"
+  },
+  "borrow_low_m": {
+   "deck": "258",
+   "where": "section 7 reading",
+   "what": "lowest total borrow (Apr 2026), $M"
+  },
+  "borrow_end_m": {
+   "deck": "348",
+   "where": "section 7 reading",
+   "what": "total borrow, Oct 2026, $M"
+  },
+  "collateral_start_b": {
+   "deck": "1.09",
+   "where": "section 7 reading",
+   "what": "total collateral, Oct 2025, $B"
+  }
+ },
+ "dip_months": [
+  "2026-02-15",
+  "2026-03-15",
+  "2026-04-15"
+ ],
+ "sources": {
+  "notes": {
+   "name": "Blockchain course notes, ch. 25 Decentralized Finance: overcollateralized lending and the utilisation-based interest rate (pp. 310-311)",
+   "url": "",
+   "type": "course notes"
+  },
+  "theblock": {
+   "name": "The Block, Elixir sunsets deUSD synthetic stablecoin following Stream Finance unwinding (Nov 2025)",
+   "url": "https://www.theblock.co/post/377961/elixir-sunsets-deusd-synthetic-stablecoin-following-stream-finance-unwinding-aims-for-full-redemptions",
+   "type": "news"
+  },
+  "defiant": {
+   "name": "The Defiant, Compound resumes withdrawals from USDC, USDS markets after Gauntlet proposal (Nov 2025)",
+   "url": "https://thedefiant.io/news/defi/compound-resumes-withdrawals-from-usdc-usds-markets-after-gauntlet-proposal",
+   "type": "news"
+  },
+  "comet": {
+   "name": "Compound III (Comet) contract interface, compound-finance/comet",
+   "url": "https://github.com/compound-finance/comet",
+   "type": "code"
+  }
+ }
+}
