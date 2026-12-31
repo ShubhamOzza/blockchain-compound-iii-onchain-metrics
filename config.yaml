@@ -1,0 +1,36 @@
+# Settings for the Compound III cUSDCv3 study. Committed before any data was read for this rebuild.
+
+chain:
+  rpc_url: https://eth.drpc.org        # keyless archive node; no API key is used or stored
+  pause_seconds: 0.15
+  retries: 6
+
+market:
+  address: "0xc3d688B66703497DAA19211EEdff47f25384cdc3"   # cUSDCv3 proxy; the Comet ABI is applied to it
+  base_decimals: 6
+  price_scale: 1.0e8
+  utilization_scale: 1.0e18
+  seconds_per_year: 31536000          # 365 days, the scale Compound's rate functions use per second
+
+sampling:
+  # Monthly: the 15th of each month at 00:00 UTC plus the pinned "today" block, as in the submission.
+  monthly_day: 15
+  today_block: 26199707               # newest block when the submission ran (15 Oct 2026)
+  months_back: 12
+  # Weekly: every 7 days from the first monthly date to the pinned block, to test whether the monthly picture holds.
+  weekly_step_days: 7
+
+analysis:
+  metrics: [total_borrow_usdc, total_collateral_usd, collateralization_ratio_pct, utilization, reserves_usdc]
+  btc_family: [WBTC, cbBTC, tBTC]
+  eth_family: [WETH, wstETH, weETH, rsETH, rETH, cbETH, ezETH, osETH]
+  ci_level: 0.95
+  reproduce_rel_tol: 1.0e-9
+
+claims:
+  c1: "The rebuild reads exactly the submitted 13-row dataset (relative difference below reproduce_rel_tol)"
+  c2: "Utilization has the lowest mean absolute correlation with the other four metrics, monthly and weekly"
+  c3: "Total borrow and total collateral are the most correlated pair, monthly and weekly"
+  c4: "Borrow and collateral still move together in weekly changes, not only in levels (95% CI of the correlation of log changes above 0)"
+  c5: "The utilization dip of Feb to Apr 2026 shows up as a lower supply rate (supply rate tracks utilization, Spearman above 0.9 weekly)"
+  c6: "BTC-family collateral is more than half of collateral value at the pinned block"
